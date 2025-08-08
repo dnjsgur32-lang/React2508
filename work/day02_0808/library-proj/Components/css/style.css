@@ -1,0 +1,48 @@
+.bg-green {
+    background-color: green
+}
+
+.bg-red {
+    background-color: red;
+}
+
+.bg-orange {
+    background-color: orange;
+}
+
+/* CAR */
+[class^="car-"] {
+    border: 2px solid black;
+}
+
+.car-a {
+    background-color: aquamarine;
+}
+.car-b {
+    background-color: whitesmoke;
+}
+.car-c {
+    background-color: blanchedalmond;
+}
+.car-d {
+    background-color: burlywood;
+}
+.car-e {
+    background-color: bisque;
+}
+
+/* 박스 */
+div{
+    margin: 20px;
+}
+.size-small {
+    width: 50px;
+    height: 30px;
+    background-color: brown;
+}
+.size-big {
+    width: 80px;
+    height: 30px;
+    background-color: chartreuse;
+}
+
